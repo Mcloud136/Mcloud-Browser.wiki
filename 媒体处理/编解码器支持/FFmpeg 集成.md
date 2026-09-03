@@ -1,7 +1,7 @@
 # FFmpeg 集成
 
-<cite>
-**本文引用的文件**
+<details><summary>本文引用的文件</summary>
+
 - [args.gn](https://github.com/Mcloud136/Mcloud-Browser/blob/main/args.gn)
 - [ffmpeg_options.gni](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/third_party/ffmpeg/ffmpeg_options.gni)
 - [ffmpeg_common.cc](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/media/ffmpeg/ffmpeg_common.cc)
@@ -14,7 +14,8 @@
 - [Enable-support-for-libfdk-aac-and-OpenH264.patch](https://github.com/Mcloud136/Mcloud-Browser/blob/main/infra/Flatpak/com.mcloud.browser/patches/ffmpeg/Enable-support-for-libfdk-aac-and-OpenH264.patch)
 - [Update-build-configuration.patch](https://github.com/Mcloud136/Mcloud-Browser/blob/main/infra/Flatpak/com.mcloud.browser/patches/ffmpeg/Update-build-configuration.patch)
 - [setup.sh](https://github.com/Mcloud136/Mcloud-Browser/blob/main/setup.sh)
-</cite>
+
+</details>
 
 ## 目录
 1. [简介](#简介)

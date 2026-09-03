@@ -1,7 +1,7 @@
 # CPU 性能分析
 
-<cite>
-**本文引用的文件**
+<details><summary>本文引用的文件</summary>
+
 - [README.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/README.md)
 - [mcloud_flags.txt](https://github.com/Mcloud136/Mcloud-Browser/blob/main/mcloud_flags.txt)
 - [win_args_mcloud.gn](https://github.com/Mcloud136/Mcloud-Browser/blob/main/win_args_mcloud.gn)
@@ -10,7 +10,8 @@
 - [benchmark/run_baseline.ps1](https://github.com/Mcloud136/Mcloud-Browser/blob/main/benchmark/run_baseline.ps1)
 - [benchmark/bench_startup.ps1](https://github.com/Mcloud136/Mcloud-Browser/blob/main/benchmark/bench_startup.ps1)
 - [docs/dev-logs/M151-opt-benchmark.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/docs/dev-logs/M151-opt-benchmark.md)
-</cite>
+
+</details>
 
 ## 目录
 1. [简介](#简介)

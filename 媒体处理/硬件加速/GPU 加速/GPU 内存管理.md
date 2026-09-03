@@ -1,7 +1,7 @@
 # GPU 内存管理
 
-<cite>
-**本文引用的文件**
+<details><summary>本文引用的文件</summary>
+
 - [mcloud_flags.txt](https://github.com/Mcloud136/Mcloud-Browser/blob/main/mcloud_flags.txt)
 - [README.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/README.md)
 - [2026-06-19-performance-optimization-design.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/docs/superpowers/specs/2026-06-19-performance-optimization-design.md)
@@ -16,7 +16,8 @@
 - [gn_args.list](https://github.com/Mcloud136/Mcloud-Browser/blob/main/infra/gn_args.list)
 - [win_gn_args.list](https://github.com/Mcloud136/Mcloud-Browser/blob/main/infra/win_gn_args.list)
 - [args.list](https://github.com/Mcloud136/Mcloud-Browser/blob/main/infra/args.list)
-</cite>
+
+</details>
 
 ## 目录
 1. [简介](#简介)

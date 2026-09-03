@@ -1,7 +1,7 @@
 # CI/CD 流水线
 
-<cite>
-**本文引用的文件**
+<details><summary>本文引用的文件</summary>
+
 - [release.yml](https://github.com/Mcloud136/Mcloud-Browser/blob/main/.github/workflows/release.yml)
 - [verify.yml](https://github.com/Mcloud136/Mcloud-Browser/blob/main/.github/workflows/verify.yml)
 - [build.sh](https://github.com/Mcloud136/Mcloud-Browser/blob/main/build.sh)
@@ -15,7 +15,8 @@
 - [BUILDING_WIN.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/docs/BUILDING_WIN.md)
 - [2026-06-20-cicd-workflow-design.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/docs/superpowers/specs/2026-06-20-cicd-workflow-design.md)
 - [2026-06-20-cicd-workflow.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/docs/superpowers/plans/2026-06-20-cicd-workflow.md)
-</cite>
+
+</details>
 
 ## 目录
 1. [简介](#简介)

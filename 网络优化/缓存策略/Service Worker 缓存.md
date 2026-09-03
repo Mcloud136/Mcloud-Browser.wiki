@@ -1,14 +1,15 @@
 # Service Worker 缓存
 
-<cite>
-**本文引用的文件**
+<details><summary>本文引用的文件</summary>
+
 - [src/content/browser/BUILD.gn](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/content/browser/BUILD.gn)
 - [src/chrome/browser/net/profile_network_context_service.cc](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/chrome/browser/net/profile_network_context_service.cc)
 - [src/chrome/app/chrome_main_delegate.cc](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/chrome/app/chrome_main_delegate.cc)
 - [src/net/url_request/url_request_http_job.cc](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/net/url_request/url_request_http_job.cc)
 - [src/net/base/load_flags_list.h](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/net/base/load_flags_list.h)
 - [other/GPC.patch](https://github.com/Mcloud136/Mcloud-Browser/blob/main/other/GPC.patch)
-</cite>
+
+</details>
 
 ## 目录
 1. [简介](#简介)

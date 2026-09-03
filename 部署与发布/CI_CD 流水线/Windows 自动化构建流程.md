@@ -1,7 +1,7 @@
 # Windows 自动化构建流程
 
-<cite>
-**本文引用的文件**
+<details><summary>本文引用的文件</summary>
+
 - [win_scripts/build_win.py](https://github.com/Mcloud136/Mcloud-Browser/blob/main/win_scripts/build_win.py)
 - [win_scripts/setup.py](https://github.com/Mcloud136/Mcloud-Browser/blob/main/win_scripts/setup.py)
 - [win_scripts/deploy_mcloud.py](https://github.com/Mcloud136/Mcloud-Browser/blob/main/win_scripts/deploy_mcloud.py)
@@ -13,7 +13,8 @@
 - [mcloud_flags.txt](https://github.com/Mcloud136/Mcloud-Browser/blob/main/mcloud_flags.txt)
 - [docs/BUILDING_WIN.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/docs/BUILDING_WIN.md)
 - [README.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/README.md)
-</cite>
+
+</details>
 
 ## 目录
 1. [简介](#简介)

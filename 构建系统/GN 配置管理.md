@@ -1,7 +1,7 @@
 # GN 配置管理
 
-<cite>
-**本文引用的文件**
+<details><summary>本文引用的文件</summary>
+
 - [args.gn](https://github.com/Mcloud136/Mcloud-Browser/blob/main/args.gn)
 - [win_args.gn](https://github.com/Mcloud136/Mcloud-Browser/blob/main/win_args.gn)
 - [win_args_mcloud.gn](https://github.com/Mcloud136/Mcloud-Browser/blob/main/win_args_mcloud.gn)
@@ -11,7 +11,8 @@
 - [AVX512_args.gn](https://github.com/Mcloud136/Mcloud-Browser/blob/main/other/AVX512/AVX512_args.gn)
 - [debug_args.gn](https://github.com/Mcloud136/Mcloud-Browser/blob/main/infra/DEBUG/debug_args.gn)
 - [mcloud_flags.txt](https://github.com/Mcloud136/Mcloud-Browser/blob/main/mcloud_flags.txt)
-</cite>
+
+</details>
 
 ## 目录
 1. [简介](#简介)

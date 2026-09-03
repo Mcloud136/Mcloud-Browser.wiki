@@ -1,7 +1,7 @@
 # Canvas GPU 加速
 
-<cite>
-**本文引用的文件**
+<details><summary>本文引用的文件</summary>
+
 - [features.cc](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/third_party/blink/common/features.cc)
 - [about_flags.cc](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/chrome/browser/about_flags.cc)
 - [mcloud_flag_entries.h](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/chrome/browser/mcloud_flag_entries.h)
@@ -11,7 +11,8 @@
 - [Revert-Reland-Linux-Ozone-Wayland-Support-fractional-scale.patch](https://github.com/Mcloud136/Mcloud-Browser/blob/main/infra/Flatpak/com.mcloud.browser/patches/chromium/Revert-Reland-Linux-Ozone-Wayland-Support-fractional-scale.patch)
 - [offline.ts](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/components/neterror/resources/dino_game/offline.ts)
 - [2026-06-19-performance-optimization-design.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/docs/superpowers/specs/2026-06-19-performance-optimization-design.md)
-</cite>
+
+</details>
 
 ## 目录
 1. [简介](#简介)

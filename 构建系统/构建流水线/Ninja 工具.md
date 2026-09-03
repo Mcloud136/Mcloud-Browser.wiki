@@ -1,14 +1,15 @@
 # Ninja 工具
 
-<cite>
-**本文引用的文件**
+<details><summary>本文引用的文件</summary>
+
 - [README.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/README.md)
 - [docs/BUILDING.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/docs/BUILDING.md)
 - [build.sh](https://github.com/Mcloud136/Mcloud-Browser/blob/main/build.sh)
 - [win_scripts/build_win.py](https://github.com/Mcloud136/Mcloud-Browser/blob/main/win_scripts/build_win.py)
 - [args.gn](https://github.com/Mcloud136/Mcloud-Browser/blob/main/args.gn)
 - [arm/android/args.list](https://github.com/Mcloud136/Mcloud-Browser/blob/main/arm/android/args.list)
-</cite>
+
+</details>
 
 ## 目录
 1. [简介](#简介)

@@ -1,7 +1,7 @@
 # GPU 内存管理
 
-<cite>
-**本文引用的文件**
+<details><summary>本文引用的文件</summary>
+
 - [src/content/common/gpu_pre_sandbox_hook_linux.cc](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/content/common/gpu_pre_sandbox_hook_linux.cc)
 - [src/chrome/browser/memory_details_linux.cc](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/chrome/browser/memory_details_linux.cc)
 - [mcloud_flags.txt](https://github.com/Mcloud136/Mcloud-Browser/blob/main/mcloud_flags.txt)
@@ -11,7 +11,8 @@
 - [docs/superpowers/specs/2026-06-20-release-notes-m150.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/docs/superpowers/specs/2026-06-20-release-notes-m150.md)
 - [README.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/README.md)
 - [infra/Flatpak/.../Revert-Reland-Linux-Ozone-Wayland-Support-fractional-scale.patch](https://github.com/Mcloud136/Mcloud-Browser/blob/main/infra/Flatpak/com.mcloud.browser/patches/chromium/Revert-Reland-Linux-Ozone-Wayland-Support-fractional-scale.patch)
-</cite>
+
+</details>
 
 ## 目录
 1. [简介](#简介)

@@ -1,7 +1,7 @@
 # PartitionAlloc 内存分配器优化
 
-<cite>
-**本文引用的文件**
+<details><summary>本文引用的文件</summary>
+
 - [README.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/README.md)
 - [mcloud_flags.txt](https://github.com/Mcloud136/Mcloud-Browser/blob/main/mcloud_flags.txt)
 - [partalloc.patch](https://github.com/Mcloud136/Mcloud-Browser/blob/main/other/partalloc.patch)
@@ -11,7 +11,8 @@
 - [M151-opt-benchmark.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/docs/dev-logs/M151-opt-benchmark.md)
 - [gn_args.list（infra）](https://github.com/Mcloud136/Mcloud-Browser/blob/main/infra/args.list)
 - [win_gn_args.list](https://github.com/Mcloud136/Mcloud-Browser/blob/main/infra/win_gn_args.list)
-</cite>
+
+</details>
 
 ## 目录
 1. [简介](#简介)

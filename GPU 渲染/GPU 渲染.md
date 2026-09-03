@@ -1,7 +1,7 @@
 # GPU 渲染
 
-<cite>
-**本文引用的文件**
+<details><summary>本文引用的文件</summary>
+
 - [about_flags.cc](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/chrome/browser/about_flags.cc)
 - [media_switches.cc](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/media/base/media_switches.cc)
 - [BUILD.gn](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/content/gpu/BUILD.gn)
@@ -11,7 +11,8 @@
 - [win_gn_args.list](https://github.com/Mcloud136/Mcloud-Browser/blob/main/infra/win_gn_args.list)
 - [mac_args.list](https://github.com/Mcloud136/Mcloud-Browser/blob/main/other/Mac/mac_args.list)
 - [diag_igpu_green_screen.ps1](https://github.com/Mcloud136/Mcloud-Browser/blob/main/benchmark/tools/diag_igpu_green_screen.ps1)
-</cite>
+
+</details>
 
 ## 目录
 1. [简介](#简介)

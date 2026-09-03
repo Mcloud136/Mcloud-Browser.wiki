@@ -1,7 +1,7 @@
 # Linux 包制作
 
-<cite>
-**本文引用的文件**
+<details><summary>本文引用的文件</summary>
+
 - [infra/APPIMAGE/README.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/infra/APPIMAGE/README.md)
 - [infra/APPIMAGE/make_appimage.sh](https://github.com/Mcloud136/Mcloud-Browser/blob/main/infra/APPIMAGE/make_appimage.sh)
 - [infra/APPIMAGE/Thorium.yml](https://github.com/Mcloud136/Mcloud-Browser/blob/main/infra/APPIMAGE/Thorium.yml)
@@ -12,7 +12,8 @@
 - [src/chrome/installer/linux/rpm/mcloud.spec.template](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/chrome/installer/linux/rpm/mcloud.spec.template)
 - [infra/Arch_Linux/.SRCINFO](https://github.com/Mcloud136/Mcloud-Browser/blob/main/infra/Arch_Linux/.SRCINFO)
 - [infra/Arch_Linux/mcloud-browser.sh](https://github.com/Mcloud136/Mcloud-Browser/blob/main/infra/Arch_Linux/mcloud-browser.sh)
-</cite>
+
+</details>
 
 ## 目录
 1. [简介](#简介)

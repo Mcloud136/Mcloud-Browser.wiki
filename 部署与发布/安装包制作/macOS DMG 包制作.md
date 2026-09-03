@@ -1,7 +1,7 @@
 # macOS DMG 包制作
 
-<cite>
-**本文引用的文件**
+<details><summary>本文引用的文件</summary>
+
 - [create_dmg.sh](https://github.com/Mcloud136/Mcloud-Browser/blob/main/create_dmg.sh)
 - [build_mac.sh](https://github.com/Mcloud136/Mcloud-Browser/blob/main/build_mac.sh)
 - [BUILDING_MAC.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/docs/BUILDING_MAC.md)
@@ -9,7 +9,8 @@
 - [mac_ARM_args.gn](https://github.com/Mcloud136/Mcloud-Browser/blob/main/other/Mac/mac_ARM_args.gn)
 - [README.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/other/Mac/README.md)
 - [build_dmg_cr.sh](https://github.com/Mcloud136/Mcloud-Browser/blob/main/infra/build_dmg_cr.sh)
-</cite>
+
+</details>
 
 ## 目录
 1. [简介](#简介)

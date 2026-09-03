@@ -1,10 +1,11 @@
 # HTTP 磁盘缓存预热
 
-<cite>
-**本文引用的文件**
+<details><summary>本文引用的文件</summary>
+
 - [features.cc](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/third_party/blink/common/features.cc)
 - [mcloud_flags.txt](https://github.com/Mcloud136/Mcloud-Browser/blob/main/mcloud_flags.txt)
-</cite>
+
+</details>
 
 ## 目录
 1. [简介](#简介)

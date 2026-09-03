@@ -1,7 +1,7 @@
 # Windows 安装包制作
 
-<cite>
-**本文引用的文件**
+<details><summary>本文引用的文件</summary>
+
 - [other/mini_installer.patch](https://github.com/Mcloud136/Mcloud-Browser/blob/main/other/mini_installer.patch)
 - [win_scripts/build_win.py](https://github.com/Mcloud136/Mcloud-Browser/blob/main/win_scripts/build_win.py)
 - [win_args.gn](https://github.com/Mcloud136/Mcloud-Browser/blob/main/win_args.gn)
@@ -10,7 +10,8 @@
 - [src/chrome/installer/mini_installer/mini_installer.ico](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/chrome/installer/mini_installer/mini_installer.ico)
 - [src/chrome/installer/mini_installer/success.ico](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/chrome/installer/mini_installer/success.ico)
 - [other/win_updater.patch](https://github.com/Mcloud136/Mcloud-Browser/blob/main/other/win_updater.patch)
-</cite>
+
+</details>
 
 ## 目录
 1. [简介](#简介)

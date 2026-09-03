@@ -1,12 +1,13 @@
 # DNS 解析优化
 
-<cite>
-**本文引用的文件**
+<details><summary>本文引用的文件</summary>
+
 - [dns_client.cc](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/net/dns/dns_client.cc)
 - [dns_transaction.cc](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/net/dns/dns_transaction.cc)
 - [default_dns_over_https_config_source.cc](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/chrome/browser/net/default_dns_over_https_config_source.cc)
 - [stub_resolver_config_reader.cc](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/chrome/browser/net/stub_resolver_config_reader.cc)
-</cite>
+
+</details>
 
 ## 目录
 1. [简介](#简介)

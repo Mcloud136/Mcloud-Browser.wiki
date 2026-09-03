@@ -1,7 +1,7 @@
 # GDB 调试
 
-<cite>
-**本文引用的文件**
+<details><summary>本文引用的文件</summary>
+
 - [DEBUGGING.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/infra/DEBUG/DEBUGGING.md)
 - [debug_args.gn](https://github.com/Mcloud136/Mcloud-Browser/blob/main/infra/DEBUG/debug_args.gn)
 - [build_debug_linux.sh](https://github.com/Mcloud136/Mcloud-Browser/blob/main/infra/DEBUG/build_debug_linux.sh)
@@ -9,7 +9,8 @@
 - [args.gn](https://github.com/Mcloud136/Mcloud-Browser/blob/main/args.gn)
 - [win_args.gn](https://github.com/Mcloud136/Mcloud-Browser/blob/main/win_args.gn)
 - [CMDLINE_FLAGS_LIST.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/infra/CMDLINE_FLAGS_LIST.md)
-</cite>
+
+</details>
 
 ## 目录
 1. [简介](#简介)

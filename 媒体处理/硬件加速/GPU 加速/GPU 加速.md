@@ -1,7 +1,7 @@
 # GPU 加速
 
-<cite>
-**本文引用的文件**
+<details><summary>本文引用的文件</summary>
+
 - [win_args_mcloud.gn](https://github.com/Mcloud136/Mcloud-Browser/blob/main/win_args_mcloud.gn)
 - [args.gn](https://github.com/Mcloud136/Mcloud-Browser/blob/main/args.gn)
 - [mcloud_flags.txt](https://github.com/Mcloud136/Mcloud-Browser/blob/main/mcloud_flags.txt)
@@ -11,7 +11,8 @@
 - [performance-optimization-design.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/docs/superpowers/specs/2026-06-19-performance-optimization-design.md)
 - [diag_igpu_green_screen.ps1](https://github.com/Mcloud136/Mcloud-Browser/blob/main/benchmark/tools/diag_igpu_green_screen.ps1)
 - [DEBUGGING.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/infra/DEBUG/DEBUGGING.md)
-</cite>
+
+</details>
 
 ## 目录
 1. [简介](#简介)

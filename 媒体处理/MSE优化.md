@@ -1,7 +1,7 @@
 # MSE优化
 
-<cite>
-**本文引用的文件**
+<details><summary>本文引用的文件</summary>
+
 - [mcloud_flags.txt](https://github.com/Mcloud136/Mcloud-Browser/blob/main/mcloud_flags.txt)
 - [README.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/README.md)
 - [media_switches.cc](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/media/base/media_switches.cc)
@@ -10,7 +10,8 @@
 - [2026-06-08-mcloud-browser-m149-upgrade-design.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/docs/superpowers/specs/2026-06-08-mcloud-browser-m149-upgrade-design.md)
 - [2026-06-20-release-notes-m150.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/docs/superpowers/specs/2026-06-20-release-notes-m150.md)
 - [CMDLINE_FLAGS_LIST.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/infra/CMDLINE_FLAGS_LIST.md)
-</cite>
+
+</details>
 
 ## 目录
 1. [简介](#简介)

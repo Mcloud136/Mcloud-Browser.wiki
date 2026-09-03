@@ -1,7 +1,7 @@
 # Windows 构建脚本
 
-<cite>
-**本文引用的文件**
+<details><summary>本文引用的文件</summary>
+
 - [win_scripts/build_win.py](https://github.com/Mcloud136/Mcloud-Browser/blob/main/win_scripts/build_win.py)
 - [win_scripts/setup.py](https://github.com/Mcloud136/Mcloud-Browser/blob/main/win_scripts/setup.py)
 - [win_scripts/clean.py](https://github.com/Mcloud136/Mcloud-Browser/blob/main/win_scripts/clean.py)
@@ -10,7 +10,8 @@
 - [docs/BUILDING_WIN.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/docs/BUILDING_WIN.md)
 - [win_args.gn](https://github.com/Mcloud136/Mcloud-Browser/blob/main/win_args.gn)
 - [docs/ABOUT_GN_ARGS.md](https://github.com/Mcloud136/Mcloud-Browser/blob/main/docs/ABOUT_GN_ARGS.md)
-</cite>
+
+</details>
 
 ## 目录
 1. [简介](#简介)

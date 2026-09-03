@@ -1,7 +1,7 @@
 # Polly 循环优化
 
-<cite>
-**本文引用的文件**
+<details><summary>本文引用的文件</summary>
+
 - [apply_polly_wiring.py](https://github.com/Mcloud136/Mcloud-Browser/blob/main/win_scripts/apply_polly_wiring.py)
 - [append_polly_configs.py](https://github.com/Mcloud136/Mcloud-Browser/blob/main/win_scripts/append_polly_configs.py)
 - [build_polly.sh](https://github.com/Mcloud136/Mcloud-Browser/blob/main/infra/build_polly.sh)
@@ -9,7 +9,8 @@
 - [build.py（Clang 构建脚本）](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/tools/clang/scripts/build.py)
 - [性能优化设计文档 v2.0](https://github.com/Mcloud136/Mcloud-Browser/blob/main/docs/superpowers/specs/2026-06-19-performance-optimization-design.md)
 - [M150 发布说明（节选）](https://github.com/Mcloud136/Mcloud-Browser/blob/main/docs/superpowers/specs/2026-06-20-release-notes-m150.md)
-</cite>
+
+</details>
 
 ## 目录
 1. [简介](#简介)

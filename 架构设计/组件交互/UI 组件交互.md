@@ -1,7 +1,7 @@
 # UI 组件交互
 
-<cite>
-**本文引用的文件**
+<details><summary>本文引用的文件</summary>
+
 - [browser.h](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/chrome/browser/ui/browser.h)
 - [browser.cc](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/chrome/browser/ui/browser.cc)
 - [browser_root_view.h](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/chrome/browser/ui/views/frame/browser_root_view.h)
@@ -14,7 +14,8 @@
 - [mcloud_flag_choices.h](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/chrome/browser/mcloud_flag_choices.h)
 - [app_menu_model.cc](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/chrome/browser/ui/toolbar/app_menu_model.cc)
 - [chrome_location_bar_model_delegate.cc](https://github.com/Mcloud136/Mcloud-Browser/blob/main/src/chrome/browser/ui/toolbar/chrome_location_bar_model_delegate.cc)
-</cite>
+
+</details>
 
 ## 目录
 1. [简介](#简介)
